@@ -26,6 +26,9 @@ Each row represents a movie or TV show. The `netflix` table contains the followi
 | `listed_in` | Genres or categories |
 | `description` | Short description of the title |
 
+**Dataset source:** [Netflix Movies and TV Shows by Shivam Bansal on Kaggle](https://www.kaggle.com/datasets/shivamb/netflix-shows)
+Download `netflix_titles.csv` from Kaggle and import it into the PostgreSQL `netflix` table.
+
 ## Example Queries
 
 ### 1. Find the most common rating for movies and TV shows
